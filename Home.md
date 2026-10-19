@@ -22,7 +22,7 @@ SMTP_BACKUP_SECURE='false'
 (ALTER THESE BOTTOM 3)
 SMTP_BACKUP_USER='your@outlook.com'
 SMTP_BACKUP_PASSWORD='your-password-or-app-password'
-SMTP_BACKUP_FROM='your@outlook.com'</span>
+SMTP_BACKUP_FROM='your@outlook.com'</pre></code></span>
 
 <h2><span>3. Start the Application</span></h2><p><span>After installing dependencies and configuring </span><code><span>.env</span></code><span>, start the application from the project's root directory.</span></p><p><span>For example:</span></p><pre><code><span>node app</span></code></pre><p><span>If your project uses a different entry point, adjust the command accordingly.</span></p></body></html><!--EndFragment-->
 </body>
