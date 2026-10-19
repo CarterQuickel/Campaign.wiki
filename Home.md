@@ -8,16 +8,22 @@ IP_ADDRESS='http://YOUR_IP'
 OLLAMA_URL='http://172.16.3.148:11434'
 OLLAMA_MODEL='llama3.2'
 
-STORY_CONTEXT_MAX_CHARS='50000'</span></code></pre><h3><span>Environment Variable Reference</span></h3>
-Variable | Description
--- | --
-SESSION_SECRET | Secret used to sign or secure session data. Keep this value private.
-AUTH_URL | URL of the authentication server.
-IP_ADDRESS | Base URL of the machine running the application. Replace YOUR_IP with your machine's IP address.
-OLLAMA_URL | URL of the Ollama server hosting the AI model. This address may change.
-OLLAMA_MODEL | Name of the Ollama model used to generate AI responses.
-STORY_CONTEXT_MAX_CHARS | Maximum number of characters allowed in the story context sent to the AI. Currently set to 50000.
+SMTP_PRIMARY_HOST='smtp.gmail.com'
+SMTP_PRIMARY_PORT='587'
+SMTP_PRIMARY_SECURE='false'
+(ALTER THESE BOTTOM 3)
+SMTP_PRIMARY_USER='your@gmail.com'
+SMTP_PRIMARY_PASSWORD='gmail-app-password'
+SMTP_PRIMARY_FROM='your@gmail.com'
 
-<h3><span>Configuration Notes</span></h3><p><code><strong><span>SESSION_SECRET</span></strong></code></p><p><span>Keep this value private and do not commit your </span><code><span>.env</span></code><span> file to GitHub. For production deployments, generate a unique, randomly generated secret.</span></p><p><code><strong><span>AUTH_URL</span></strong></code></p><p><span>The current authentication server is:</span></p><pre><code><span>http://formbar.yorktechapps.com</span></code></pre><p><span>Change this value if the authentication server changes.</span></p><p><code><strong><span>IP_ADDRESS</span></strong></code></p><p><span>Replace </span><code><span>YOUR_IP</span></code><span> with the IP address of the machine running the application.</span></p><p><span>For example:</span></p><pre><code><span>IP_ADDRESS='http://192.168.1.100'</span></code></pre><p><span>Use the appropriate address for your network. Other devices will need to be able to reach this address if they are accessing the application over your local network.</span></p><p><code><strong><span>OLLAMA_URL</span></strong></code></p><p><span>The current Ollama server is configured as:</span></p><pre><code><span>http://172.16.3.148:11434</span></code></pre><p><span>This is the address of the server hosting the AI model. If the server's address changes, update </span><code><span>OLLAMA_URL</span></code><span> accordingly.</span></p><p><code><strong><span>OLLAMA_MODEL</span></strong></code></p><p><span>The current model is:</span></p><pre><code><span>OLLAMA_MODEL='llama3.2'</span></code></pre><p><span>You can replace </span><code><span>llama3.2</span></code><span> with another model available on the configured Ollama server, provided the application and server support it.</span></p><p><code><strong><span>STORY_CONTEXT_MAX_CHARS</span></strong></code></p><p><span>The current story context limit is:</span></p><pre><code><span>STORY_CONTEXT_MAX_CHARS='50000'</span></code></pre><p><span>This setting specifies a maximum of 50,000 characters for the story context, assuming the application uses this variable to limit the context it sends to the AI. Adjust the value if you need to change how much story history is available to the model.</span></p><h2><span>3. Start the Application</span></h2><p><span>After installing dependencies and configuring </span><code><span>.env</span></code><span>, start the application from the project's root directory.</span></p><p><span>For example:</span></p><pre><code><span>node app</span></code></pre><p><span>If your project uses a different entry point, adjust the command accordingly.</span></p></body></html><!--EndFragment-->
+SMTP_BACKUP_HOST='smtp.office365.com'
+SMTP_BACKUP_PORT='587'
+SMTP_BACKUP_SECURE='false'
+(ALTER THESE BOTTOM 3)
+SMTP_BACKUP_USER='your@outlook.com'
+SMTP_BACKUP_PASSWORD='your-password-or-app-password'
+SMTP_BACKUP_FROM='your@outlook.com'
+
+<h2><span>3. Start the Application</span></h2><p><span>After installing dependencies and configuring </span><code><span>.env</span></code><span>, start the application from the project's root directory.</span></p><p><span>For example:</span></p><pre><code><span>node app</span></code></pre><p><span>If your project uses a different entry point, adjust the command accordingly.</span></p></body></html><!--EndFragment-->
 </body>
 </html>
