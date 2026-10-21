@@ -6,7 +6,7 @@ AUTH_URL='http://formbar.yorktechapps.com'
 IP_ADDRESS='http://YOUR_IP'
 
 OLLAMA_URL='http://172.16.3.168:11434'
-OLLAMA_MODEL='llama3.2'
+OPENAI_MODEL='llama3.2'
 
 SMTP_PRIMARY_HOST='smtp.gmail.com'
 SMTP_PRIMARY_PORT='587'
