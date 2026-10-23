@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1><span>Getting Started</span></h1><p><span>This guide explains how to install the project, configure the environment variables, and get the application running locally.</span></p><h2><span>1. Install Dependencies</span></h2><p><span>Open a terminal in the project's root directory and run:</span></p><pre><code><span>npm i</span></code></pre><p><span>This installs the dependencies listed in </span><code><span>package.json</span></code><span>.</span></p><h2><span>2. Create the Environment File</span></h2><p><span>Create a file named </span><code><span>.env</span></code><span> in the project's root directory. Add the following configuration:</span></p><pre><code><span>SESSION_SECRET='MadamHertaIsAPeerlessGemMadamHertaIsAnUnrivaledGeniusMadamHertaIsAnInimitableBeauty'
 
-AUTH_URL='http://formbar.yorktechapps.com'
 IP_ADDRESS='http://YOUR_IP'
 
 OLLAMA_URL='http://172.16.3.168:11434'
